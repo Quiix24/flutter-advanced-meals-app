@@ -520,7 +520,7 @@ dependencies:
 ### Installation Steps
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/flutter_meals_app.git
+   git clone https://github.com/Quiix24/flutter_meals_app.git
    cd flutter_meals_app
    ```
 
@@ -557,28 +557,27 @@ dependencies:
 │                     Data Sources                             │
 ├──────────────────────────────────────────────────────────────┤
 │  dummy_data.dart                                             │
-│  ├─ availableCategories (List<Category>)                    │
-│  └─ dummyMeals (List<Meal>)                                 │
+│  ├─ availableCategories (List<Category>)                     │
+│  └─ dummyMeals (List<Meal>)                                  │
 └────────────────────────┬───────────────────────────────────┘
                          │
                          ▼
 ┌──────────────────────────────────────────────────────────────┐
-│                     Providers Layer                         │
+│                     Providers Layer                          │
 ├──────────────────────────────────────────────────────────────┤
-│  meals_provider.dart → mealsProviders                       │
-│  favorites_provider.dart → favoriteMealsProvider            │
-│  filters_provider.dart → filtersProvider                    │
+│  meals_provider.dart → mealsProviders                        │
+│  favorites_provider.dart → favoriteMealsProvider             │
+│  filters_provider.dart → filtersProvider                     │
 └────────────────────────┬───────────────────────────────────┘
                          │
                          ▼
 ┌──────────────────────────────────────────────────────────────┐
-│                    UI Screens                               │
+│                    UI Screens                                │
 ├──────────────────────────────────────────────────────────────┤
-│  TabsScreen (Main Navigation)                               │
-│  ├─ CategoriesScreen (Consumer)                             │
-│  ├─ MealsScreen (Consumer)                                  │
-│  ├─ MealDetailsScreen (Consumer)                            │
-│  └─ FiltersScreen (Consumer)                                │
+│  TabsScreen (Main Navigation)                                │
+│  ├─ CategoriesScreen (Consumer)                              │
+│  ├─ MealsScreen (Consumer)                                   │
+│  └─ FiltersScreen (Consumer)                                 │
 └──────────────────────────────────────────────────────────────┘
 ```
 
